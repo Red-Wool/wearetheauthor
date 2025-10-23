@@ -1,0 +1,41 @@
+[gd_resource type="Resource" script_class="EffectList" load_steps=11 format=3 uid="uid://cad3up5mj5dht"]
+
+[ext_resource type="Script" uid="uid://deqik6fepo566" path="res://Scripts/BubbleEffects/BaseBubbleEffect.gd" id="1_08dv5"]
+[ext_resource type="Script" uid="uid://dbrota3rog4pt" path="res://Scripts/BubbleEffects/BigBubbleEffect.gd" id="2_7sf16"]
+[ext_resource type="AudioStream" uid="uid://o0krhxts40sn" path="res://Music/SFX/multhit1.ogg" id="3_82m86"]
+[ext_resource type="AudioStream" uid="uid://drtxqiv2ami5c" path="res://Music/SFX/multhit2.ogg" id="4_5sd63"]
+[ext_resource type="Script" uid="uid://cs1lmirf0i7x7" path="res://Scripts/EffectList.gd" id="5_6l5e7"]
+
+[sub_resource type="Resource" id="Resource_66kkb"]
+script = ExtResource("2_7sf16")
+size_increase = 0.1
+metadata/_custom_type_script = "uid://dbrota3rog4pt"
+
+[sub_resource type="Resource" id="Resource_6a8ng"]
+script = ExtResource("2_7sf16")
+size_increase = 0.05
+metadata/_custom_type_script = "uid://dbrota3rog4pt"
+
+[sub_resource type="Resource" id="Resource_im1hl"]
+script = ExtResource("2_7sf16")
+size_increase = 0.2
+metadata/_custom_type_script = "uid://dbrota3rog4pt"
+
+[sub_resource type="Resource" id="Resource_y4ung"]
+script = ExtResource("2_7sf16")
+size_increase = -0.1
+metadata/_custom_type_script = "uid://dbrota3rog4pt"
+
+[sub_resource type="Resource" id="Resource_yuooh"]
+script = ExtResource("2_7sf16")
+size_increase = 0.5
+metadata/_custom_type_script = "uid://dbrota3rog4pt"
+
+[resource]
+script = ExtResource("5_6l5e7")
+rare_chance = 0.05
+common_effect = Array[ExtResource("1_08dv5")]([SubResource("Resource_66kkb"), SubResource("Resource_6a8ng")])
+rare_effect = Array[ExtResource("1_08dv5")]([SubResource("Resource_im1hl"), SubResource("Resource_y4ung"), SubResource("Resource_yuooh")])
+common_sfx = ExtResource("3_82m86")
+rare_sfx = ExtResource("4_5sd63")
+metadata/_custom_type_script = "uid://cs1lmirf0i7x7"

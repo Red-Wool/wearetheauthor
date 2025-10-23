@@ -1,0 +1,11 @@
+Model Information:
+* title:	Twin engine
+* source:	https://sketchfab.com/3d-models/twin-engine-328d6f5a6b524b3ca5a482d80956eefe
+* author:	UlissesVinicios (https://sketchfab.com/UlissesVinicios)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Twin engine" (https://sketchfab.com/3d-models/twin-engine-328d6f5a6b524b3ca5a482d80956eefe) by UlissesVinicios (https://sketchfab.com/UlissesVinicios) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

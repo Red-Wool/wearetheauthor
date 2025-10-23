@@ -1,0 +1,49 @@
+[gd_scene load_steps=5 format=3 uid="uid://b0ee1avi1hbi1"]
+
+[ext_resource type="Script" uid="uid://dtnqy5nbx3tn8" path="res://GameManager.gd" id="1_y51jb"]
+
+[sub_resource type="Gradient" id="Gradient_kkm3p"]
+colors = PackedColorArray(1, 1, 1, 1, 1, 1, 1, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_y51jb"]
+gradient = SubResource("Gradient_kkm3p")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_yowjo"]
+viewport_path = NodePath("SubViewport")
+
+[node name="Typing" type="Node2D"]
+
+[node name="Camera" type="Camera2D" parent="."]
+
+[node name="GameManager" type="Node2D" parent="."]
+script = ExtResource("1_y51jb")
+
+[node name="PlayerInput" type="LineEdit" parent="GameManager"]
+offset_left = -100.0
+offset_top = 180.0
+offset_right = 100.0
+offset_bottom = 212.0
+
+[node name="BG" type="Sprite2D" parent="."]
+z_index = -1
+scale = Vector2(20, 20)
+texture = SubResource("GradientTexture2D_y51jb")
+
+[node name="ViewportRender" type="Sprite2D" parent="."]
+texture_filter = 3
+texture = SubResource("ViewportTexture_yowjo")
+
+[node name="SubViewport" type="SubViewport" parent="."]
+transparent_bg = true
+canvas_item_default_texture_filter = 0
+size = Vector2i(1152, 648)
+render_target_update_mode = 4
+
+[node name="Camera3D" type="Camera3D" parent="SubViewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="SubViewport"]
+directional_shadow_split_1 = 0.0
+
+[node name="BubbleSpawer" type="Node3D" parent="SubViewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)

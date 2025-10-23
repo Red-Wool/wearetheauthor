@@ -1,0 +1,70 @@
+[gd_resource type="Resource" script_class="EffectList" load_steps=24 format=3 uid="uid://csg2pkic6yrcc"]
+
+[ext_resource type="Script" uid="uid://deqik6fepo566" path="res://Scripts/BubbleEffects/BaseBubbleEffect.gd" id="1_e58oc"]
+[ext_resource type="Script" uid="uid://d05f4645cc5d6" path="res://Scripts/BubbleEffects/SpawnObjectBubbleEffect.gd" id="2_wvr4c"]
+[ext_resource type="AudioStream" uid="uid://d0dh7xo5o0rq1" path="res://Music/SFX/holo1.ogg" id="2_yc1ks"]
+[ext_resource type="PackedScene" uid="uid://2rmoks2d8uqw" path="res://Art/Models/airplane.tscn" id="3_33s6n"]
+[ext_resource type="AudioStream" uid="uid://c3suot0le3tq1" path="res://Music/SFX/polychrome1.ogg" id="3_uiaqq"]
+[ext_resource type="PackedScene" uid="uid://dppu7qy065u6b" path="res://Art/Models/cat.tscn" id="4_8msge"]
+[ext_resource type="Script" uid="uid://cs1lmirf0i7x7" path="res://Scripts/EffectList.gd" id="4_f1300"]
+[ext_resource type="PackedScene" uid="uid://bnhivqyor14ad" path="res://Art/Models/discus_fish.tscn" id="5_hce0e"]
+[ext_resource type="PackedScene" uid="uid://dgapu48x7ruyk" path="res://Art/Models/heart.tscn" id="6_8c4pu"]
+[ext_resource type="PackedScene" uid="uid://b0v75ds7hn7e1" path="res://Art/Models/block.tscn" id="7_33s6n"]
+[ext_resource type="PackedScene" uid="uid://deihwh3qfdg6d" path="res://Art/Models/donut.tscn" id="8_8msge"]
+[ext_resource type="PackedScene" uid="uid://mxyw4qe5ogjd" path="res://Art/Models/dolphin.tscn" id="8_041yw"]
+[ext_resource type="PackedScene" uid="uid://c613xs6opw0q4" path="res://Art/Models/frutiger_aero_friend.tscn" id="9_5gbs0"]
+[ext_resource type="PackedScene" uid="uid://d01ahtg8ahm3y" path="res://Art/Models/seahorse.tscn" id="10_jdueo"]
+
+[sub_resource type="Resource" id="Resource_mqvsy"]
+script = ExtResource("2_wvr4c")
+spawn_prefab = ExtResource("3_33s6n")
+metadata/_custom_type_script = "uid://d05f4645cc5d6"
+
+[sub_resource type="Resource" id="Resource_vvqhw"]
+script = ExtResource("2_wvr4c")
+spawn_prefab = ExtResource("4_8msge")
+metadata/_custom_type_script = "uid://d05f4645cc5d6"
+
+[sub_resource type="Resource" id="Resource_y2cgs"]
+script = ExtResource("2_wvr4c")
+spawn_prefab = ExtResource("5_hce0e")
+metadata/_custom_type_script = "uid://d05f4645cc5d6"
+
+[sub_resource type="Resource" id="Resource_plvo6"]
+script = ExtResource("2_wvr4c")
+spawn_prefab = ExtResource("6_8c4pu")
+metadata/_custom_type_script = "uid://d05f4645cc5d6"
+
+[sub_resource type="Resource" id="Resource_8msge"]
+script = ExtResource("2_wvr4c")
+spawn_prefab = ExtResource("7_33s6n")
+metadata/_custom_type_script = "uid://d05f4645cc5d6"
+
+[sub_resource type="Resource" id="Resource_hce0e"]
+script = ExtResource("2_wvr4c")
+spawn_prefab = ExtResource("8_8msge")
+metadata/_custom_type_script = "uid://d05f4645cc5d6"
+
+[sub_resource type="Resource" id="Resource_40lo8"]
+script = ExtResource("2_wvr4c")
+spawn_prefab = ExtResource("8_041yw")
+metadata/_custom_type_script = "uid://d05f4645cc5d6"
+
+[sub_resource type="Resource" id="Resource_3ps3e"]
+script = ExtResource("2_wvr4c")
+spawn_prefab = ExtResource("9_5gbs0")
+metadata/_custom_type_script = "uid://d05f4645cc5d6"
+
+[sub_resource type="Resource" id="Resource_doc6a"]
+script = ExtResource("2_wvr4c")
+spawn_prefab = ExtResource("10_jdueo")
+metadata/_custom_type_script = "uid://d05f4645cc5d6"
+
+[resource]
+script = ExtResource("4_f1300")
+rare_chance = 0.2
+common_effect = Array[ExtResource("1_e58oc")]([SubResource("Resource_mqvsy"), SubResource("Resource_vvqhw"), SubResource("Resource_y2cgs"), SubResource("Resource_plvo6"), SubResource("Resource_8msge"), SubResource("Resource_hce0e")])
+rare_effect = Array[ExtResource("1_e58oc")]([SubResource("Resource_40lo8"), SubResource("Resource_3ps3e"), SubResource("Resource_doc6a")])
+common_sfx = ExtResource("2_yc1ks")
+rare_sfx = ExtResource("3_uiaqq")
+metadata/_custom_type_script = "uid://cs1lmirf0i7x7"

@@ -1,0 +1,26 @@
+[remap]
+
+importer="3d_texture"
+type="CompressedTexture3D"
+uid="uid://nep83ukqukxa"
+path="res://.godot/imported/GothBubbleLUT.png-fc8d0f7163c2c1ec668cd026342dd77f.ctex3d"
+metadata={
+"vram_texture": false
+}
+
+[deps]
+
+source_file="res://Art/LUTs/GothBubbleLUT.png"
+dest_files=["res://.godot/imported/GothBubbleLUT.png-fc8d0f7163c2c1ec668cd026342dd77f.ctex3d"]
+
+[params]
+
+compress/mode=0
+compress/high_quality=false
+compress/lossy_quality=0.7
+compress/hdr_compression=1
+compress/channel_pack=0
+mipmaps/generate=false
+mipmaps/limit=-1
+slices/horizontal=33
+slices/vertical=1

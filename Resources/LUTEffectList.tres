@@ -1,0 +1,86 @@
+[gd_resource type="Resource" script_class="EffectList" load_steps=26 format=3 uid="uid://s7xkl0vovtva"]
+
+[ext_resource type="Script" uid="uid://deqik6fepo566" path="res://Scripts/BubbleEffects/BaseBubbleEffect.gd" id="1_6d5ph"]
+[ext_resource type="CompressedTexture3D" uid="uid://d2ruquamnl64b" path="res://Art/LUTs/BubbleLUTs1.png" id="2_ae7gp"]
+[ext_resource type="Script" uid="uid://b6qpt55df81dk" path="res://Scripts/BubbleEffects/LUTBubbleEffect.gd" id="3_fvlt3"]
+[ext_resource type="CompressedTexture3D" uid="uid://c5stxf4orslfr" path="res://Art/LUTs/BubbleLUTs2.png" id="4_ap2ny"]
+[ext_resource type="CompressedTexture3D" uid="uid://duykpqt4408nl" path="res://Art/LUTs/BubbleLUTs3.png" id="5_4j3ee"]
+[ext_resource type="CompressedTexture3D" uid="uid://b1a7cpod0t27w" path="res://Art/LUTs/BubbleLUTs4.png" id="6_m8ii7"]
+[ext_resource type="CompressedTexture3D" uid="uid://bs17dx6oysqx6" path="res://Art/LUTs/BubbleLUTs5.png" id="7_fcugy"]
+[ext_resource type="CompressedTexture3D" uid="uid://bci4omgv0olkv" path="res://Art/LUTs/BubbleLUTs6.png" id="8_eino6"]
+[ext_resource type="AudioStream" uid="uid://bugn7jqsygrok" path="res://Music/SFX/foil1.ogg" id="9_t053t"]
+[ext_resource type="CompressedTexture3D" uid="uid://cdcg0udcxkry5" path="res://Art/LUTs/CandyCaneBubbleLUTs.png" id="10_80h1a"]
+[ext_resource type="CompressedTexture3D" uid="uid://b2gni1j6wp0o6" path="res://Art/LUTs/GlitchyBubbleLUT.png" id="11_wxycl"]
+[ext_resource type="CompressedTexture3D" uid="uid://nep83ukqukxa" path="res://Art/LUTs/GothBubbleLUT.png" id="12_a37hm"]
+[ext_resource type="CompressedTexture3D" uid="uid://l4jtuvs0e48j" path="res://Art/LUTs/NegativeBubbleLUTs.png" id="13_5ootb"]
+[ext_resource type="AudioStream" uid="uid://di8is3sawtb1b" path="res://Music/SFX/negative.ogg" id="14_or0se"]
+[ext_resource type="Script" uid="uid://cs1lmirf0i7x7" path="res://Scripts/EffectList.gd" id="15_gil33"]
+
+[sub_resource type="Resource" id="Resource_k81ln"]
+script = ExtResource("3_fvlt3")
+bubble_lut = ExtResource("2_ae7gp")
+text_lut = ExtResource("2_ae7gp")
+metadata/_custom_type_script = "uid://b6qpt55df81dk"
+
+[sub_resource type="Resource" id="Resource_qydhv"]
+script = ExtResource("3_fvlt3")
+bubble_lut = ExtResource("4_ap2ny")
+text_lut = ExtResource("4_ap2ny")
+metadata/_custom_type_script = "uid://b6qpt55df81dk"
+
+[sub_resource type="Resource" id="Resource_sha6u"]
+script = ExtResource("3_fvlt3")
+bubble_lut = ExtResource("5_4j3ee")
+text_lut = ExtResource("5_4j3ee")
+metadata/_custom_type_script = "uid://b6qpt55df81dk"
+
+[sub_resource type="Resource" id="Resource_svllv"]
+script = ExtResource("3_fvlt3")
+bubble_lut = ExtResource("6_m8ii7")
+text_lut = ExtResource("6_m8ii7")
+metadata/_custom_type_script = "uid://b6qpt55df81dk"
+
+[sub_resource type="Resource" id="Resource_ukm7h"]
+script = ExtResource("3_fvlt3")
+bubble_lut = ExtResource("7_fcugy")
+text_lut = ExtResource("7_fcugy")
+metadata/_custom_type_script = "uid://b6qpt55df81dk"
+
+[sub_resource type="Resource" id="Resource_wmp67"]
+script = ExtResource("3_fvlt3")
+bubble_lut = ExtResource("8_eino6")
+text_lut = ExtResource("8_eino6")
+metadata/_custom_type_script = "uid://b6qpt55df81dk"
+
+[sub_resource type="Resource" id="Resource_62bpy"]
+script = ExtResource("3_fvlt3")
+bubble_lut = ExtResource("10_80h1a")
+text_lut = ExtResource("10_80h1a")
+metadata/_custom_type_script = "uid://b6qpt55df81dk"
+
+[sub_resource type="Resource" id="Resource_ofuec"]
+script = ExtResource("3_fvlt3")
+bubble_lut = ExtResource("11_wxycl")
+text_lut = ExtResource("11_wxycl")
+metadata/_custom_type_script = "uid://b6qpt55df81dk"
+
+[sub_resource type="Resource" id="Resource_yu1qj"]
+script = ExtResource("3_fvlt3")
+bubble_lut = ExtResource("12_a37hm")
+text_lut = ExtResource("12_a37hm")
+metadata/_custom_type_script = "uid://b6qpt55df81dk"
+
+[sub_resource type="Resource" id="Resource_mxp5u"]
+script = ExtResource("3_fvlt3")
+bubble_lut = ExtResource("13_5ootb")
+text_lut = ExtResource("13_5ootb")
+metadata/_custom_type_script = "uid://b6qpt55df81dk"
+
+[resource]
+script = ExtResource("15_gil33")
+rare_chance = 0.05
+common_effect = Array[ExtResource("1_6d5ph")]([SubResource("Resource_k81ln"), SubResource("Resource_qydhv"), SubResource("Resource_sha6u"), SubResource("Resource_svllv"), SubResource("Resource_ukm7h"), SubResource("Resource_wmp67")])
+rare_effect = Array[ExtResource("1_6d5ph")]([SubResource("Resource_62bpy"), SubResource("Resource_ofuec"), SubResource("Resource_yu1qj"), SubResource("Resource_mxp5u")])
+common_sfx = ExtResource("9_t053t")
+rare_sfx = ExtResource("14_or0se")
+metadata/_custom_type_script = "uid://cs1lmirf0i7x7"

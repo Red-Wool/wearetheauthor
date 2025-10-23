@@ -1,0 +1,368 @@
+[gd_scene load_steps=83 format=3 uid="uid://b0ee1avi1hbi1"]
+
+[ext_resource type="Script" uid="uid://dtnqy5nbx3tn8" path="res://Scripts/GameManager.gd" id="1_y51jb"]
+[ext_resource type="Script" uid="uid://dxwocu6vinrfv" path="res://Scripts/AudioManager.gd" id="2_6s1xu"]
+[ext_resource type="AudioStream" uid="uid://dg1l3jdmiow26" path="res://Music/Night Time (Globe).mp3" id="2_kkm3p"]
+[ext_resource type="Script" uid="uid://cs1lmirf0i7x7" path="res://Scripts/EffectList.gd" id="2_y4ung"]
+[ext_resource type="Resource" uid="uid://s7xkl0vovtva" path="res://Resources/LUTEffectList.tres" id="3_im1hl"]
+[ext_resource type="AudioStream" uid="uid://chj6beyomeauk" path="res://Music/piano-a_A_major.wav" id="3_y51jb"]
+[ext_resource type="Resource" uid="uid://ce6t0s8t6ho3e" path="res://Resources/FontEffectList.tres" id="4_6rwf1"]
+[ext_resource type="AudioStream" uid="uid://bmbk5ny81y831" path="res://Music/piano-c_C_major.wav" id="4_c813o"]
+[ext_resource type="CompressedTexture3D" uid="uid://d2ruquamnl64b" path="res://Art/LUTs/BubbleLUTs1.png" id="4_mcjeb"]
+[ext_resource type="AudioStream" uid="uid://b5cs17jfulnqv" path="res://Music/piano-d_D_major.wav" id="5_7dssv"]
+[ext_resource type="Resource" uid="uid://cad3up5mj5dht" path="res://Resources/BigBubbleEffectList.tres" id="5_ipmex"]
+[ext_resource type="Script" uid="uid://b6qpt55df81dk" path="res://Scripts/BubbleEffects/LUTBubbleEffect.gd" id="5_tauv0"]
+[ext_resource type="AudioStream" uid="uid://jsebrygq5sih" path="res://Music/piano-g_G_major.wav" id="6_7dssv"]
+[ext_resource type="CompressedTexture3D" uid="uid://c5stxf4orslfr" path="res://Art/LUTs/BubbleLUTs2.png" id="6_7xoqw"]
+[ext_resource type="Resource" uid="uid://csg2pkic6yrcc" path="res://Resources/ObjectSpawnEffectList.tres" id="6_im1hl"]
+[ext_resource type="CompressedTexture3D" uid="uid://duykpqt4408nl" path="res://Art/LUTs/BubbleLUTs3.png" id="7_vkv2u"]
+[ext_resource type="CompressedTexture3D" uid="uid://b1a7cpod0t27w" path="res://Art/LUTs/BubbleLUTs4.png" id="8_3tvy5"]
+[ext_resource type="Script" uid="uid://d05f4645cc5d6" path="res://Scripts/BubbleEffects/SpawnObjectBubbleEffect.gd" id="8_k7bl2"]
+[ext_resource type="Texture2D" uid="uid://dehmrgxvggsre" path="res://icon.svg" id="8_yjp4d"]
+[ext_resource type="CompressedTexture3D" uid="uid://bs17dx6oysqx6" path="res://Art/LUTs/BubbleLUTs5.png" id="9_003vc"]
+[ext_resource type="PackedScene" uid="uid://c613xs6opw0q4" path="res://Art/Models/frutiger_aero_friend.tscn" id="9_y4ung"]
+[ext_resource type="CompressedTexture3D" uid="uid://bci4omgv0olkv" path="res://Art/LUTs/BubbleLUTs6.png" id="10_62bpy"]
+[ext_resource type="PackedScene" uid="uid://mxyw4qe5ogjd" path="res://Art/Models/dolphin.tscn" id="10_y4ung"]
+[ext_resource type="CompressedTexture3D" uid="uid://cdcg0udcxkry5" path="res://Art/LUTs/CandyCaneBubbleLUTs.png" id="11_7xoqw"]
+[ext_resource type="FontFile" uid="uid://chspgno5kkht4" path="res://Art/Fonts/Deutsch.ttf" id="11_62bpy"]
+[ext_resource type="Script" uid="uid://dgwaxv6roivgd" path="res://Scripts/EffectCatalog.gd" id="11_ofuec"]
+[ext_resource type="Script" uid="uid://dbrota3rog4pt" path="res://Scripts/BubbleEffects/BigBubbleEffect.gd" id="11_yuooh"]
+[ext_resource type="FontFile" uid="uid://bh3b6f0gty3db" path="res://Art/Fonts/OCR-a___.ttf" id="12_ofuec"]
+[ext_resource type="CompressedTexture3D" uid="uid://b2gni1j6wp0o6" path="res://Art/LUTs/GlitchyBubbleLUT.png" id="12_vkv2u"]
+[ext_resource type="CompressedTexture3D" uid="uid://nep83ukqukxa" path="res://Art/LUTs/GothBubbleLUT.png" id="13_3tvy5"]
+[ext_resource type="CompressedTexture3D" uid="uid://l4jtuvs0e48j" path="res://Art/LUTs/NegativeBubbleLUTs.png" id="14_003vc"]
+[ext_resource type="Shader" uid="uid://bgo67twk3vl6p" path="res://Blur.gdshader" id="14_6a8ng"]
+[ext_resource type="Texture2D" uid="uid://cqlwx3g2vp6qe" path="res://Art/park.png" id="14_66kkb"]
+[ext_resource type="CompressedTexture3D" uid="uid://h8wuoxa36ypn" path="res://Art/LUTs/CrazyBubbleLUTs.png" id="23_svllv"]
+[ext_resource type="PackedScene" uid="uid://deihwh3qfdg6d" path="res://Art/Models/donut.tscn" id="24_lh7mw"]
+[ext_resource type="PackedScene" uid="uid://dgapu48x7ruyk" path="res://Art/Models/heart.tscn" id="25_buw3p"]
+[ext_resource type="PackedScene" uid="uid://d01ahtg8ahm3y" path="res://Art/Models/seahorse.tscn" id="26_hyjmk"]
+[ext_resource type="PackedScene" uid="uid://2rmoks2d8uqw" path="res://Art/Models/airplane.tscn" id="27_w5io5"]
+[ext_resource type="PackedScene" uid="uid://b0v75ds7hn7e1" path="res://Art/Models/block.tscn" id="28_upnfi"]
+[ext_resource type="PackedScene" uid="uid://dppu7qy065u6b" path="res://Art/Models/cat.tscn" id="29_co78d"]
+[ext_resource type="PackedScene" uid="uid://bnhivqyor14ad" path="res://Art/Models/discus_fish.tscn" id="30_plvsu"]
+[ext_resource type="FontFile" uid="uid://c65vnjkfce1th" path="res://Art/Fonts/Cowboys 2.0.otf" id="31_dk7mx"]
+[ext_resource type="Script" uid="uid://bqkxhxnqx7geq" path="res://Scripts/BubbleEffects/TextBubbleEffect.gd" id="32_3os61"]
+[ext_resource type="FontFile" uid="uid://beg0d4212tr5f" path="res://Art/Fonts/DS-DIGIB.TTF" id="34_qauds"]
+[ext_resource type="FontFile" uid="uid://cmyhtc5pw0s0g" path="res://Art/Fonts/RobotoMono-Bold.ttf" id="36_qt4a8"]
+[ext_resource type="FontFile" uid="uid://coh0kr61mhtbk" path="res://Art/Fonts/Oups_Clean.otf" id="37_0cu7r"]
+
+[sub_resource type="Resource" id="Resource_p7yw1"]
+script = ExtResource("11_ofuec")
+add_effect_chance = 0.2
+max_effects = 4
+listings = Array[ExtResource("2_y4ung")]([ExtResource("3_im1hl"), ExtResource("4_6rwf1"), ExtResource("5_ipmex"), ExtResource("6_im1hl")])
+metadata/_custom_type_script = "uid://dgwaxv6roivgd"
+
+[sub_resource type="Resource" id="Resource_tgjij"]
+script = ExtResource("8_k7bl2")
+spawn_prefab = ExtResource("27_w5io5")
+metadata/_custom_type_script = "uid://d05f4645cc5d6"
+
+[sub_resource type="Resource" id="Resource_tauv0"]
+script = ExtResource("11_yuooh")
+size_increase = 1.0
+metadata/_custom_type_script = "uid://dbrota3rog4pt"
+
+[sub_resource type="Resource" id="Resource_7od33"]
+script = ExtResource("5_tauv0")
+bubble_lut = ExtResource("6_7xoqw")
+text_lut = ExtResource("6_7xoqw")
+metadata/_custom_type_script = "uid://b6qpt55df81dk"
+
+[sub_resource type="Resource" id="Resource_mobvg"]
+script = ExtResource("8_k7bl2")
+spawn_prefab = ExtResource("29_co78d")
+metadata/_custom_type_script = "uid://d05f4645cc5d6"
+
+[sub_resource type="Resource" id="Resource_w24hj"]
+script = ExtResource("8_k7bl2")
+spawn_prefab = ExtResource("9_y4ung")
+metadata/_custom_type_script = "uid://d05f4645cc5d6"
+
+[sub_resource type="Resource" id="Resource_ukm7h"]
+script = ExtResource("5_tauv0")
+bubble_lut = ExtResource("11_7xoqw")
+text_lut = ExtResource("11_7xoqw")
+metadata/_custom_type_script = "uid://b6qpt55df81dk"
+
+[sub_resource type="Resource" id="Resource_iroac"]
+script = ExtResource("8_k7bl2")
+spawn_prefab = ExtResource("29_co78d")
+metadata/_custom_type_script = "uid://d05f4645cc5d6"
+
+[sub_resource type="Resource" id="Resource_akka0"]
+script = ExtResource("32_3os61")
+font = ExtResource("31_dk7mx")
+metadata/_custom_type_script = "uid://bqkxhxnqx7geq"
+
+[sub_resource type="Resource" id="Resource_fkov8"]
+script = ExtResource("5_tauv0")
+bubble_lut = ExtResource("23_svllv")
+text_lut = ExtResource("23_svllv")
+metadata/_custom_type_script = "uid://b6qpt55df81dk"
+
+[sub_resource type="Resource" id="Resource_mfjke"]
+script = ExtResource("8_k7bl2")
+spawn_prefab = ExtResource("28_upnfi")
+metadata/_custom_type_script = "uid://d05f4645cc5d6"
+
+[sub_resource type="Resource" id="Resource_gwdxx"]
+script = ExtResource("32_3os61")
+font = ExtResource("11_62bpy")
+metadata/_custom_type_script = "uid://bqkxhxnqx7geq"
+
+[sub_resource type="Resource" id="Resource_mcjeb"]
+script = ExtResource("8_k7bl2")
+spawn_prefab = ExtResource("10_y4ung")
+metadata/_custom_type_script = "uid://d05f4645cc5d6"
+
+[sub_resource type="Resource" id="Resource_hpdnl"]
+script = ExtResource("8_k7bl2")
+spawn_prefab = ExtResource("24_lh7mw")
+metadata/_custom_type_script = "uid://d05f4645cc5d6"
+
+[sub_resource type="Resource" id="Resource_iq1kc"]
+script = ExtResource("32_3os61")
+font = ExtResource("34_qauds")
+metadata/_custom_type_script = "uid://bqkxhxnqx7geq"
+
+[sub_resource type="Resource" id="Resource_yuooh"]
+script = ExtResource("8_k7bl2")
+spawn_prefab = ExtResource("9_y4ung")
+metadata/_custom_type_script = "uid://d05f4645cc5d6"
+
+[sub_resource type="Resource" id="Resource_cx22l"]
+script = ExtResource("8_k7bl2")
+spawn_prefab = ExtResource("30_plvsu")
+metadata/_custom_type_script = "uid://d05f4645cc5d6"
+
+[sub_resource type="Resource" id="Resource_tfkb1"]
+script = ExtResource("8_k7bl2")
+spawn_prefab = ExtResource("9_y4ung")
+metadata/_custom_type_script = "uid://d05f4645cc5d6"
+
+[sub_resource type="Resource" id="Resource_hd4rd"]
+script = ExtResource("5_tauv0")
+bubble_lut = ExtResource("12_vkv2u")
+text_lut = ExtResource("12_vkv2u")
+metadata/_custom_type_script = "uid://b6qpt55df81dk"
+
+[sub_resource type="Resource" id="Resource_iehxm"]
+script = ExtResource("5_tauv0")
+bubble_lut = ExtResource("13_3tvy5")
+text_lut = ExtResource("13_3tvy5")
+metadata/_custom_type_script = "uid://b6qpt55df81dk"
+
+[sub_resource type="Resource" id="Resource_n7qsd"]
+script = ExtResource("5_tauv0")
+bubble_lut = ExtResource("9_003vc")
+text_lut = ExtResource("9_003vc")
+metadata/_custom_type_script = "uid://b6qpt55df81dk"
+
+[sub_resource type="Resource" id="Resource_cpl3k"]
+script = ExtResource("8_k7bl2")
+spawn_prefab = ExtResource("25_buw3p")
+metadata/_custom_type_script = "uid://d05f4645cc5d6"
+
+[sub_resource type="Resource" id="Resource_sxuvn"]
+script = ExtResource("8_k7bl2")
+spawn_prefab = ExtResource("25_buw3p")
+metadata/_custom_type_script = "uid://d05f4645cc5d6"
+
+[sub_resource type="Resource" id="Resource_tvahd"]
+script = ExtResource("5_tauv0")
+bubble_lut = ExtResource("14_003vc")
+text_lut = ExtResource("14_003vc")
+metadata/_custom_type_script = "uid://b6qpt55df81dk"
+
+[sub_resource type="Resource" id="Resource_ae21b"]
+script = ExtResource("32_3os61")
+font = ExtResource("12_ofuec")
+metadata/_custom_type_script = "uid://bqkxhxnqx7geq"
+
+[sub_resource type="Resource" id="Resource_ypisi"]
+script = ExtResource("32_3os61")
+font = ExtResource("37_0cu7r")
+metadata/_custom_type_script = "uid://bqkxhxnqx7geq"
+
+[sub_resource type="Resource" id="Resource_mxp5u"]
+script = ExtResource("5_tauv0")
+bubble_lut = ExtResource("8_3tvy5")
+text_lut = ExtResource("8_3tvy5")
+metadata/_custom_type_script = "uid://b6qpt55df81dk"
+
+[sub_resource type="Resource" id="Resource_wmp67"]
+script = ExtResource("5_tauv0")
+bubble_lut = ExtResource("4_mcjeb")
+text_lut = ExtResource("4_mcjeb")
+metadata/_custom_type_script = "uid://b6qpt55df81dk"
+
+[sub_resource type="Resource" id="Resource_3tluf"]
+script = ExtResource("8_k7bl2")
+spawn_prefab = ExtResource("28_upnfi")
+metadata/_custom_type_script = "uid://d05f4645cc5d6"
+
+[sub_resource type="Resource" id="Resource_158ug"]
+script = ExtResource("32_3os61")
+font = ExtResource("36_qt4a8")
+metadata/_custom_type_script = "uid://bqkxhxnqx7geq"
+
+[sub_resource type="Resource" id="Resource_c6pfi"]
+script = ExtResource("8_k7bl2")
+spawn_prefab = ExtResource("26_hyjmk")
+metadata/_custom_type_script = "uid://d05f4645cc5d6"
+
+[sub_resource type="Resource" id="Resource_7xoqw"]
+script = ExtResource("11_yuooh")
+size_increase = -0.15
+metadata/_custom_type_script = "uid://dbrota3rog4pt"
+
+[sub_resource type="Resource" id="Resource_yu1qj"]
+script = ExtResource("5_tauv0")
+bubble_lut = ExtResource("7_vkv2u")
+text_lut = ExtResource("7_vkv2u")
+metadata/_custom_type_script = "uid://b6qpt55df81dk"
+
+[sub_resource type="Resource" id="Resource_1jbt7"]
+script = ExtResource("5_tauv0")
+bubble_lut = ExtResource("10_62bpy")
+text_lut = ExtResource("10_62bpy")
+metadata/_custom_type_script = "uid://b6qpt55df81dk"
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ukm7h"]
+shader = ExtResource("14_6a8ng")
+shader_parameter/blur_radius = 16
+shader_parameter/blur_scale = 3.351
+shader_parameter/darkness = 1.238
+shader_parameter/fade_direction = 3
+shader_parameter/fade_cutoff = 1.0
+shader_parameter/fade_intensity = 10.0
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_yowjo"]
+viewport_path = NodePath("SubViewport")
+
+[node name="Typing" type="Node2D"]
+
+[node name="Camera" type="Camera2D" parent="."]
+
+[node name="GameManager" type="Node2D" parent="." node_paths=PackedStringArray("spawn_node")]
+unique_name_in_owner = true
+script = ExtResource("1_y51jb")
+spawn_node = NodePath("../SubViewport/BubbleSpawer")
+effect_catalog = SubResource("Resource_p7yw1")
+effect_dictionary = {
+"airplane": SubResource("Resource_tgjij"),
+"big": SubResource("Resource_tauv0"),
+"blue": SubResource("Resource_7od33"),
+"boba": SubResource("Resource_mobvg"),
+"buddy": SubResource("Resource_w24hj"),
+"candy": SubResource("Resource_ukm7h"),
+"cat": SubResource("Resource_iroac"),
+"cowboy": SubResource("Resource_akka0"),
+"crazy": SubResource("Resource_fkov8"),
+"cube": SubResource("Resource_mfjke"),
+"deutsch": SubResource("Resource_gwdxx"),
+"dolphin": SubResource("Resource_mcjeb"),
+"donut": SubResource("Resource_hpdnl"),
+"ds": SubResource("Resource_iq1kc"),
+"duck": SubResource("Resource_yuooh"),
+"fish": SubResource("Resource_cx22l"),
+"friend": SubResource("Resource_tfkb1"),
+"glitch": SubResource("Resource_hd4rd"),
+"goth": SubResource("Resource_iehxm"),
+"green": SubResource("Resource_n7qsd"),
+"heart": SubResource("Resource_cpl3k"),
+"love": SubResource("Resource_sxuvn"),
+"negative": SubResource("Resource_tvahd"),
+"ocr": SubResource("Resource_ae21b"),
+"oups": SubResource("Resource_ypisi"),
+"pink": SubResource("Resource_mxp5u"),
+"red": SubResource("Resource_wmp67"),
+"redwool": SubResource("Resource_3tluf"),
+"roboto": SubResource("Resource_158ug"),
+"seahorse": SubResource("Resource_c6pfi"),
+"small": SubResource("Resource_7xoqw"),
+"teal": SubResource("Resource_yu1qj"),
+"yellow": SubResource("Resource_1jbt7")
+}
+
+[node name="PlayerInput" type="LineEdit" parent="GameManager"]
+offset_left = -100.0
+offset_top = 180.0
+offset_right = 100.0
+offset_bottom = 212.0
+
+[node name="AudioManager" type="Node2D" parent="." node_paths=PackedStringArray("spare_audio_players", "spawn_bubble_sfx")]
+unique_name_in_owner = true
+script = ExtResource("2_6s1xu")
+spare_audio_players = [NodePath("SpareAudioPlayers/PlayerA"), NodePath("SpareAudioPlayers/PlayerB"), NodePath("SpareAudioPlayers/PlayerC"), NodePath("SpareAudioPlayers/PlayerD")]
+spawn_bubble_sfx = [NodePath("SpawnBubbleSFX/PianoA"), NodePath("SpawnBubbleSFX/PianoC"), NodePath("SpawnBubbleSFX/PianoD"), NodePath("SpawnBubbleSFX/PianoG")]
+
+[node name="Music" type="AudioStreamPlayer2D" parent="AudioManager"]
+stream = ExtResource("2_kkm3p")
+autoplay = true
+
+[node name="SpareAudioPlayers" type="Node2D" parent="AudioManager"]
+
+[node name="PlayerA" type="AudioStreamPlayer2D" parent="AudioManager/SpareAudioPlayers"]
+stream = ExtResource("3_y51jb")
+volume_db = -5.0
+
+[node name="PlayerB" type="AudioStreamPlayer2D" parent="AudioManager/SpareAudioPlayers"]
+stream = ExtResource("4_c813o")
+volume_db = -5.0
+
+[node name="PlayerC" type="AudioStreamPlayer2D" parent="AudioManager/SpareAudioPlayers"]
+stream = ExtResource("5_7dssv")
+volume_db = -5.0
+
+[node name="PlayerD" type="AudioStreamPlayer2D" parent="AudioManager/SpareAudioPlayers"]
+stream = ExtResource("6_7dssv")
+volume_db = -5.0
+
+[node name="SpawnBubbleSFX" type="Node2D" parent="AudioManager"]
+
+[node name="PianoA" type="AudioStreamPlayer2D" parent="AudioManager/SpawnBubbleSFX"]
+stream = ExtResource("3_y51jb")
+volume_db = -20.0
+
+[node name="PianoC" type="AudioStreamPlayer2D" parent="AudioManager/SpawnBubbleSFX"]
+stream = ExtResource("4_c813o")
+volume_db = -20.0
+
+[node name="PianoD" type="AudioStreamPlayer2D" parent="AudioManager/SpawnBubbleSFX"]
+stream = ExtResource("5_7dssv")
+volume_db = -20.0
+
+[node name="PianoG" type="AudioStreamPlayer2D" parent="AudioManager/SpawnBubbleSFX"]
+stream = ExtResource("6_7dssv")
+volume_db = -20.0
+
+[node name="BG" type="Sprite2D" parent="."]
+z_index = -1
+material = SubResource("ShaderMaterial_ukm7h")
+texture = ExtResource("14_66kkb")
+
+[node name="ViewportRender" type="Sprite2D" parent="."]
+texture_filter = 3
+texture = SubResource("ViewportTexture_yowjo")
+
+[node name="SubViewport" type="SubViewport" parent="."]
+transparent_bg = true
+canvas_item_default_texture_filter = 0
+size = Vector2i(1152, 648)
+render_target_update_mode = 4
+
+[node name="Camera3D" type="Camera3D" parent="SubViewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 2)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="SubViewport"]
+directional_shadow_split_1 = 0.0
+
+[node name="BubbleSpawer" type="Node3D" parent="SubViewport"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1, 0)
+
+[node name="Sprite3D" type="Sprite3D" parent="SubViewport"]
+visible = false
+texture = ExtResource("8_yjp4d")
